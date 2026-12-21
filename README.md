@@ -1,5 +1,9 @@
 # Khoroch — খরচ
 
+**Live app:** https://site-75e6453920d84deb902f68cb78f78fcc115.freebuff.page
+
+**Vercel mirror:** https://takamati-matitaka.vercel.app
+
 A shared flat expense tracker for cash **and** online spends, built for four people living together.
 One ledger, one passcode, month-by-month and year-by-year totals, and an AI that types your expenses
 for you.
