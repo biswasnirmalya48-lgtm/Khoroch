@@ -175,3 +175,7 @@ src/
   api.js        fetch client + INR formatting
   styles.css
 ```
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
